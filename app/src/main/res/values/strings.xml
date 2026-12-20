@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Pikat_Java</string>
+    <string name="name_app">PIKAT</string>
+    <string name="description_app">Perpustakaan Informasi Kriptografi Analitik Terintegrasi</string>
+</resources>
