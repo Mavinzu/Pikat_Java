@@ -18,6 +18,6 @@ public class SplashActivity extends AppCompatActivity {
             Intent intent = new Intent(SplashActivity.this, LoginActivity.class);
             startActivity(intent);
             finish(); // Menutup SplashScreen agar tidak bisa ditekan tombol Back
-        }, 3000);
+        }, 10000);
     }
 }
